@@ -9,7 +9,8 @@ import reparto.Repartidor;
  */
 public class Main {
     public static void main(String[] args) {
-        Cliente cliente = new Cliente("Antonio Helguera", "Calle Génova 12");
+        Cliente cliente2= new Cliente("Pepito", "Casanova 12", 35)
+        Cliente cliente = new Cliente("Antonio Helguera", "Calle Génova 12", 28);
         Repartidor repartidor = new Repartidor("Luis");
 
         Producto p1 = new Producto("Pizza carbonara", 10.0);
