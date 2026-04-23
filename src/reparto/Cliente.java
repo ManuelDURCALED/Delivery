@@ -12,10 +12,12 @@ import reparto.Pedido;
 public class Cliente {
     private String nombre;
     private String direccion;
+    private int edad;
 
-    public Cliente(String nombre, String direccion) {
+    public Cliente(String nombre, String direccion, int edad ) {
         this.nombre = nombre;
         this.direccion = direccion;
+        this.edad = edad;
     }
 
     public Pedido crearPedido() {
